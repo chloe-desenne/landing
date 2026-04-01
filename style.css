@@ -1,0 +1,167 @@
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===========================
+   GENERAL
+=========================== */
+body {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  margin: 0;
+  color: #E0E0E0;
+  background-image: url("image/background.jpg");
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* ===========================
+   BANNER
+=========================== */
+.banner {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  background-image:
+    linear-gradient(rgba(0,0,30,0.6), rgba(0,0,30,0.6)),
+    url('images/background.jpg');
+
+  background-size: cover;
+  background-position: center;
+}
+
+.banner-content {
+  max-width: 600px;
+}
+
+.banner-content h1 {
+  font-size: 70px;
+  color: #7FB3FF;
+  margin-bottom: 15px;
+}
+
+.banner-content h2 {
+  font-size: 28px;
+  color: #D0D8E0;
+  font-weight: lighter;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 16px;
+  color: #C0C8D0;
+  margin-bottom: 25px;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+.btn-blue {
+  background-color: #1F3B5A;
+  color: #E0E0E0;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-weight: bold;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn-blue:hover {
+  background-color: #3A5F8F;
+  transform: translateY(-2px);
+}
+
+/* ===========================
+   CARDS
+=========================== */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* structure cours + style */
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  flex-basis: 250px;
+  flex-grow: 1;
+  margin: 10px;
+
+  background-color: #1B2430;
+  border-radius: 10px;
+  padding: 20px;
+
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* 🔥 HOVER EFFECT (retour du style) */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.8);
+}
+
+/* image */
+.card img {
+  width: 150px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* texte */
+.card h3 {
+  flex-grow: 1;
+  padding-left: 20px;
+  color: #A9D0F5;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 950px) {
+  .container {
+    width: 90%;
+  }
+}
+
+@media (max-width: 600px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    max-width: 90%;
+  }
+
+  .banner-content h1 {
+    font-size: 40px;
+  }
+
+  .banner-content h2 {
+    font-size: 20px;
+  }
+}
